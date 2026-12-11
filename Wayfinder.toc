@@ -1,0 +1,38 @@
+## Interface: 16001
+## Title: |cFFE0B450Wayfinder|r
+## Notes: Standalone In-Site Zone Leveling Guide for World of Warcraft: Forever.
+## Notes-deDE: Eigenstaendiger In-Site-Leveling-Guide fuer World of Warcraft: Forever.
+## Notes-esES: Guia de leveo In-Site independiente para World of Warcraft: Forever.
+## Notes-esMX: Guia de leveo In-Site independiente para World of Warcraft: Forever.
+## Notes-frFR: Guide de montee en niveau In-Site autonome pour World of Warcraft: Forever.
+## Notes-ptBR: Guia de nivelamento In-Site independente para World of Warcraft: Forever.
+## Notes-ruRU: Avtonomnyy In-Site gayd prokachki dlya World of Warcraft: Forever.
+## Notes-koKR: World of Warcraft: Forever 독립형 인사이트 레벨링 가이드.
+## Notes-zhCN: 魔兽世界：Forever 独立原地升级指南。
+## Notes-zhTW: 魔獸世界：Forever 獨立原地升級指南。
+## Author: Filius-Severus
+## Version: 1.0.0-beta
+## OptionalDeps: LibForeverData
+## SavedVariables: WayfinderDB
+## SavedVariablesPerCharacter: WayfinderCharDB
+
+Core\Init.lua
+Core\Locale.lua
+Core\DataBridge.lua
+Core\ZoneIndex.lua
+Core\Engine.lua
+Engine\Router.lua
+Engine\Automation.lua
+Engine\Services.lua
+AtlasMesh\Registry.lua
+AtlasMesh\Atlas_EK.lua
+AtlasMesh\Atlas_Kalimdor.lua
+Nav\PathEngine.lua
+Nav\NavCore.lua
+Nav\Arrow.lua
+Nav\Waypoint3D.lua
+Nav\MinimapTrail.lua
+Nav\WorldMapTrail.lua
+UI\Theme.lua
+UI\GuideFrame.lua
+UI\RadarFrame.lua
